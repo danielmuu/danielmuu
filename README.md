@@ -3,8 +3,8 @@
 
 #### Tools I use daily
 
-| [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 | [Claude Code](https://claude.ai/code)
+| [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 | [Todoist](https://www.todoist.com)
 |
 
@@ -12,6 +12,7 @@
 
 | [Ktor](https://ktor.io/)
 | [Spring Boot](https://spring.io/projects/spring-boot)
+| [Astro](https://astro.build)
 |
 
 #### Technologies I use
@@ -35,6 +36,10 @@ Bedrock | SQS | S3 | Lambda | EKS | DocumentDB | DynamoDB |
 |
 
 #### Pet projects
+
+##### Websites
+
+Building modern, SEO- and GEO-optimized websites for small businesses.
 
 ##### Klimperlichtung
 
